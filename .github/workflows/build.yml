@@ -62,6 +62,7 @@ jobs:
           set -e
           BUILD_TOOLS=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -n 1)
           "$BUILD_TOOLS/aapt2" dump badging "BatteryGuard-${{ github.run_number }}.apk" | head -n 12
+          "$BUILD_TOOLS/apksigner" verify --print-certs "BatteryGuard-${{ github.run_number }}.apk"
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
@@ -69,8 +70,17 @@ jobs:
           tag_name: build-${{ github.run_number }}
           name: "Battery Guard - build ${{ github.run_number }}"
           body: |
-            APK مبني من GitHub Actions تلقائيًا.
-            التطبيق: حامي البطارية
+            **حامي البطارية** — APK مبني من GitHub Actions.
+
+            - قراءة حقيقية من النظام: النسبة، الحرارة، الصحة، الجهد، التيار
+            - تحليل استهلاك البرامج من سجل الاستخدام (بإذنك) وترتيبها
+            - زر «نظّف» + قائمة البرامج الثقيلة بزر يفتح شاشة إيقافها
+            - قائمة برامج محمية (whitelist)
+            - تنبيهات ٨٠٪ / ٣٠٪ / ١٥٪ وتنبيه الشاحن بعد ١٠٠٪
+            - اختصار سريع في لوحة الإعدادات
+            - سجل وتقرير أسبوعي (استهلاك النوم، أعلى حرارة، مرات الشحن)
+
+            التثبيت: نزّل الـAPK وافتحه، واسمح بالتثبيت من مصدر غير معروف لو طلب.
           files: BatteryGuard-${{ github.run_number }}.apk
           draft: false
           prerelease: false
