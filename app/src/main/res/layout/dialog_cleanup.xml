@@ -13,6 +13,16 @@
         android:layout_height="46dp"
         android:indeterminateTint="@color/brand_green" />
 
+    <ImageView
+        android:id="@+id/iv_done"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:background="@drawable/bg_pill"
+        android:contentDescription="@string/cleanup_self_done"
+        android:padding="11dp"
+        android:src="@drawable/ic_check"
+        android:visibility="gone" />
+
     <TextView
         android:id="@+id/tv_clean_state"
         android:layout_width="wrap_content"

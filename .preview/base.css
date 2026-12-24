@@ -1,0 +1,17 @@
+@font-face { font-family: 'Cairo'; src: url('cairo_regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'Cairo'; src: url('cairo_bold.ttf'); font-weight: 700; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 360px; background: #F5FAF7; font-family: 'Cairo'; color: #0F231C; direction: rtl; }
+.wrap { padding: 18px; }
+.card { background: #FFFFFF; border: 1px solid #E1ECE6; border-radius: 22px; padding: 18px; }
+.stat { background: #F5FAF7; border-radius: 16px; padding: 12px; display: flex; align-items: center; gap: 8px; }
+.stat .lbl { font-size: 12px; color: #5B6F67; }
+.stat .val { font-size: 18px; font-weight: 700; }
+.muted { font-size: 13px; color: #5B6F67; line-height: 1.6; }
+.row { display: flex; gap: 10px; }
+.btn { background: #127A5A; color: #fff; border-radius: 18px; height: 58px; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 17px; font-weight: 700; }
+.btn-tonal { background: #D9F1E7; color: #0B5C43; border-radius: 12px; height: 40px; padding: 0 16px; font-size: 13px; display:flex; align-items:center; }
+.btn-out { border: 1px solid #A9C7BC; color: #127A5A; border-radius: 20px; height: 44px; display:flex; align-items:center; justify-content:center; gap:6px; font-size: 14px; font-weight:600; flex:1; }
+.sect { font-size: 17px; font-weight: 700; }
+.item { background:#fff; border:1px solid #E1ECE6; border-radius: 22px; padding: 12px; display:flex; align-items:center; gap:10px; margin-top:8px; }
+.ico { width: 40px; height: 40px; border-radius: 12px; display:flex; align-items:center; justify-content:center; font-size: 18px; }

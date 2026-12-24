@@ -62,9 +62,9 @@ public class ProtectedAdapter extends RecyclerView.Adapter<ProtectedAdapter.VH> 
         Row row = items.get(position);
         holder.label.setText(row.label);
         holder.icon.setImageDrawable(row.icon);
-        holder.switch.setOnCheckedChangeListener(null);
-        holder.switch.setChecked(row.on);
-        holder.switch.setOnCheckedChangeListener((buttonView, isChecked) -> {
+        holder.switchView.setOnCheckedChangeListener(null);
+        holder.switchView.setChecked(row.on);
+        holder.switchView.setOnCheckedChangeListener((buttonView, isChecked) -> {
             row.on = isChecked;
             if (listener != null) {
                 listener.onToggle(row.pkg, isChecked);

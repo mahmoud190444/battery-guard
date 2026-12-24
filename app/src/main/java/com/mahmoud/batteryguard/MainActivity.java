@@ -177,6 +177,7 @@ public class MainActivity extends AppCompatActivity {
         if (dialog.getWindow() != null) {
             dialog.getWindow().setBackgroundDrawableResource(R.drawable.bg_card);
             dialog.getWindow().setDimAmount(0.35f);
+            dialog.getWindow().setWindowAnimations(R.style.CleanDialogAnim);
         }
         try {
             dialog.show();
@@ -186,14 +187,32 @@ public class MainActivity extends AppCompatActivity {
         ChargeWatchService.stop(this);
         deleteTree(getCacheDir());
 
-        new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(() -> {
+        final android.os.Handler handler = new android.os.Handler(android.os.Looper.getMainLooper());
+        handler.postDelayed(() -> {
+            View done = dialog.findViewById(R.id.iv_done);
+            View spinner = dialog.findViewById(R.id.pb_clean);
+            TextView state = dialog.findViewById(R.id.tv_clean_state);
+            if (done != null) {
+                done.setVisibility(View.VISIBLE);
+                done.setAlpha(0f);
+                done.animate().alpha(1f).scaleX(1.1f).scaleY(1.1f).setDuration(180).start();
+            }
+            if (spinner != null) {
+                spinner.setVisibility(View.GONE);
+            }
+            if (state != null) {
+                state.setText(R.string.cleanup_self_done);
+            }
+        }, 700);
+
+        handler.postDelayed(() -> {
             try {
                 dialog.dismiss();
             } catch (Throwable ignored) {
             }
             Toast.makeText(this, R.string.cleanup_self_done, Toast.LENGTH_SHORT).show();
             startActivity(new Intent(this, CleanupActivity.class));
-        }, 1200);
+        }, 1500);
     }
 
     private void deleteTree(File f) {

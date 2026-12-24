@@ -19,7 +19,6 @@ android {
         targetSdk 35
         versionCode Integer.parseInt(project.findProperty('appVersionCode') ?: '1')
         versionName project.findProperty('appVersionName') ?: '1.0.0'
-        resourceConfigurations += ['ar', 'en']
     }
 
     signingConfigs {
@@ -37,7 +36,9 @@ android {
         release {
             minifyEnabled false
             shrinkResources false
-            signingConfig hasSigning ? signingConfigs.release : signingConfigs.debug
+            if (hasSigning) {
+                signingConfig signingConfigs.release
+            }
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
