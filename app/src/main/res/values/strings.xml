@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حامي البطارية</string>
+    <string name="app_tagline">متابعة حقيقية لاستهلاك البطارية</string>
+    <string name="tile_label">تنظيف البطارية</string>
+
+    <string name="battery_level_label">نسبة الشحن</string>
+    <string name="card_battery_title">حالة البطارية</string>
+    <string name="label_temp">الحرارة</string>
+    <string name="label_health">الصحة</string>
+    <string name="label_voltage">الجهد</string>
+    <string name="label_current">التيار</string>
+    <string name="label_status">الحالة</string>
+    <string name="value_unknown">غير متاح</string>
+    <string name="value_na">—</string>
+
+    <string name="clean_now">نظّف دلوقتي</string>
+    <string name="clean_caption">بيقفل مراقب التطبيق ويمسح الكاش، وبيوريك كل برنامج تقيل بزر يوديك على إيقافه.</string>
+    <string name="usage_title">أكتر البرامج استهلاكًا</string>
+    <string name="usage_subtitle">آخر ٢٤ ساعة — تقديري من وقت التشغيل</string>
+    <string name="usage_perm_title">محتاج إذن الوصول للاستخدام</string>
+    <string name="usage_perm_body">عشان أعرف مين بيشتغل في الخلفية، أندرويد بيطلب منك تسمح بالوصول لسجل الاستخدام. الإذن بيقرا وقت تشغيل البرامج بس، ومش بيبعت حاجة لأي مكان.</string>
+    <string name="usage_perm_button">اسمح بالوصول</string>
+    <string name="usage_perm_granted">الإذن مفتوح</string>
+    <string name="usage_empty">مفيش بيانات كفاية لسه. استخدم التليفون شوية وارجع تاني.</string>
+    <string name="see_all">شوف الكل</string>
+
+    <string name="alerts_title">تنبيهات الشحن الصحية</string>
+    <string name="alerts_body">تنبيه عند ٨٠٪ و٣٠٪ و١٥٪، وتنبيه لو الشاحن فضل موصول بعد ١٠٠٪.</string>
+
+    <string name="nav_protected">البرامج المحمية</string>
+    <string name="nav_history">سجل البطارية</string>
+    <string name="nav_battery_settings">إعدادات البطارية</string>
+
+    <string name="footer_note">مفيش روت ومفيش وعود كاذبة: أندرويد مش بيسمح لتطبيق إنه يوقف تطبيق تاني بنفسه. التطبيق بيقيس ويحلل ويوصلك لشاشة الإيقاف بضغطة.</string>
+
+    <string name="cleanup_title">تنظيف البرامج الثقيلة</string>
+    <string name="cleanup_intro">دوس «إيقاف» جنب كل برنامج تقيل، وبعدها دوس «إيقاف إجباري» في الشاشة اللي هتفتح. البرامج اللي في قائمة المحمية مش بتظهر هنا.</string>
+    <string name="cleanup_self_done">اتقفل مراقب التطبيق واتمسح الكاش بتاعه.</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_open_settings">إعدادات البرنامج</string>
+    <string name="cleanup_empty">مفيش برامج تقيلة في آخر ٢٤ ساعة.</string>
+    <string name="cleanup_how">إزاي أوقف البرنامج؟</string>
+
+    <string name="protected_title">البرامج المحمية</string>
+    <string name="protected_intro">البرامج اللي تضيفها هنا مش هتظهر أبدًا في اقتراحات الإيقاف، ولا في تنبيهات الاستهلاك.</string>
+    <string name="protected_empty">مفيش برامج محمية لحد دلوقتي.</string>
+    <string name="protected_search">دوّر على برنامج</string>
+    <string name="protected_added">اتضاف للمحمية</string>
+    <string name="protected_removed">اتشال من المحمية</string>
+
+    <string name="history_title">سجل البطارية</string>
+    <string name="history_range">آخر ٧ أيام</string>
+    <string name="stat_idle_drain">استهلاك أثناء النوم</string>
+    <string name="stat_idle_unit">٪ في الساعة</string>
+    <string name="stat_max_temp">أعلى حرارة</string>
+    <string name="stat_charges">مرات الشحن</string>
+    <string name="stat_screen">وقت الشاشة النهاردة</string>
+    <string name="history_empty">لسه مفيش عينات كفاية. التطبيق بيسجّل عينة كل ربع ساعة تقريبًا.</string>
+    <string name="chart_level">نسبة الشحن</string>
+    <string name="chart_temp">الحرارة</string>
+    <string name="report_title">تقرير الأسبوع</string>
+    <string name="report_day_drain">النوم</string>
+    <string name="report_day_temp">الحرارة</string>
+
+    <string name="notif_channel_alerts">تنبيهات البطارية</string>
+    <string name="notif_channel_alerts_desc">تنبيهات الشحن الصحي</string>
+    <string name="notif_channel_watch">مراقبة الشحن</string>
+    <string name="notif_channel_watch_desc">إشعار ثابت بيظهر وقت الشحن بس</string>
+    <string name="notif_80_title">البطارية وصلت ٨٠٪</string>
+    <string name="notif_80_body">فصل الشاحن عند ٨٠٪ بيطوّل عمر البطارية. مش لازم توصل ١٠٠٪ كل مرة.</string>
+    <string name="notif_100_title">الشحن كمل</string>
+    <string name="notif_100_body">البطارية وصلت ١٠٠٪ والبرنامج شايف الشاحن لسه موصول. افصله عشان الحرارة والضغط يقلّوا.</string>
+    <string name="notif_30_title">البطارية ٣٠٪</string>
+    <string name="notif_30_body">وقت تشحن، أو شغّل موفّر الطاقة لو مش هتقدر تشحن قريب.</string>
+    <string name="notif_15_title">البطارية ١٥٪</string>
+    <string name="notif_15_body">الشحن قرب يخلص. ارجع للشاحن أو اقفل البرامج التقيلة.</string>
+    <string name="notif_watch_title">مراقب الشحن شغال</string>
+    <string name="notif_watch_body">بيتابع نسبة الشحن عشان ينبهك في الوقت الصح.</string>
+
+    <string name="advice_cool">الحرارة كويسة. سيب التليفون في مكان متهوي بعيد عن الشمس.</string>
+    <string name="advice_warm">الحرارة بدأت تعلى. شيل الجراب وابعد عن الشمس.</string>
+    <string name="advice_hot">الحرارة عالية. افصل الشاحن وابعد التليفون عن أي حاجة سخنة.</string>
+    <string name="advice_charging_high">وصلت فوق ٨٠٪ وانت بتشحن. فصل الشاحن دلوقتي بيطوّل عمر البطارية.</string>
+    <string name="advice_low">الشحن واطي. شغّل موفّر الطاقة أو اقفل البرامج التقيلة من تحت.</string>
+    <string name="advice_idle_ok">الجهاز بينام كويس وانت مش بتستخدمه.</string>
+    <string name="advice_idle_bad">في استهلاك وانت مش بتستخدم التليفون. بص على البرامج تحت.</string>
+    <string name="advice_doze_off">وضع الخمول مش شغال. اسأل النظام يستثني التطبيق من تحسين البطارية عشان المراقبة تشتغل بثبات.</string>
+
+    <string name="dialog_about_title">عن التطبيق</string>
+    <string name="dialog_about_body">حامي البطارية بيقيس بيانات حقيقية من نظام أندرويد: النسبة، الحرارة، الصحة، الجهد والتيار. تحليل البرامج مبني على سجل الاستخدام اللي بتسمح بيه، ودرجة الاستهلاك تقديرية من وقت التشغيل وعدد مرات الفتح — مش قياس ملي أمبير لكل برنامج، لأن الرقم ده محتاج صلاحيات النظام.</string>
+    <string name="dialog_close">تمام</string>
+    <string name="action_battery_optimization">استثني من تحسين البطارية</string>
+    <string name="toast_optimization_ok">المراقبة هتشتغل بثبات أكتر.</string>
+    <string name="cleaning_now">بينظّف ويجمع الأرقام…</string>
+    <string name="loading">بيحمّل…</string>
+    <string name="minutes_short">د</string>
+    <string name="hours_short">س</string>
+</resources>

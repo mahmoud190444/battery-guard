@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_green">#3DDBA4</color>
+    <color name="brand_green_dark">#1F8E6B</color>
+    <color name="brand_green_soft">#17372B</color>
+    <color name="brand_teal">#4FD1DB</color>
+    <color name="ink">#E8F4EE</color>
+    <color name="ink_muted">#9DB4AA</color>
+    <color name="surface">#0C1411</color>
+    <color name="card">#15201B</color>
+    <color name="line">#24352D</color>
+    <color name="warn">#F0B37E</color>
+    <color name="danger">#F2B8B5</color>
+    <color name="good">#3DDBA4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="scrim">#000000</color>
+</resources>
