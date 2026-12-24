@@ -4,7 +4,7 @@
 body { width: 360px; background: #F5FAF7; font-family: 'Cairo'; color: #0F231C; direction: rtl; }
 .wrap { padding: 18px; }
 .card { background: #FFFFFF; border: 1px solid #E1ECE6; border-radius: 22px; padding: 18px; }
-.stat { background: #F5FAF7; border-radius: 16px; padding: 12px; display: flex; align-items: center; gap: 8px; }
+.stat { background: #EAF4EF; border-radius: 16px; padding: 12px; display: flex; align-items: center; gap: 8px; }
 .stat .lbl { font-size: 12px; color: #5B6F67; }
 .stat .val { font-size: 18px; font-weight: 700; }
 .muted { font-size: 13px; color: #5B6F67; line-height: 1.6; }

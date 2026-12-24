@@ -47,7 +47,7 @@ public class HistoryActivity extends AppCompatActivity {
         double idle = Stats.idleDrainPerHour(samples);
         tvDrain.setText(idle > 0 ? String.format(Locale.US, "%.1f", idle) : getString(R.string.value_na));
         double maxTemp = Stats.maxTemp(samples);
-        tvTemp.setText(maxTemp > 0 ? String.format(Locale.US, "%.1f°", maxTemp) : getString(R.string.value_na));
+        tvTemp.setText(maxTemp > 0 ? "\u200E" + String.format(Locale.US, "%.1f°", maxTemp) : getString(R.string.value_na));
         tvCharges.setText(String.valueOf(Stats.chargeCount(samples)));
 
         if (UsageHelper.hasUsageAccess(this)) {
@@ -104,9 +104,9 @@ public class HistoryActivity extends AppCompatActivity {
             row.setTextColor(ContextCompat.getColor(this, R.color.ink));
             row.setText(dayFmt.format(new Date(from))
                     + "   ·   " + getString(R.string.report_day_drain) + " "
-                    + (idle > 0 ? String.format(Locale.US, "%.1f", idle) : "—") + "٪/س"
+                    + "\u200E" + (idle > 0 ? String.format(Locale.US, "%.1f", idle) : "—") + "٪/س" + "\u200E"
                     + "   ·   " + getString(R.string.report_day_temp) + " "
-                    + (temp > 0 ? String.format(Locale.US, "%.1f", temp) : "—") + "°");
+                    + "\u200E" + (temp > 0 ? String.format(Locale.US, "%.1f", temp) : "—") + "°" + "\u200E");
             container.addView(row);
         }
         if (container.getChildCount() == 0) {

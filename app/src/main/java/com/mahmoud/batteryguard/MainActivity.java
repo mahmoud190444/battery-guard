@@ -266,15 +266,15 @@ public class MainActivity extends AppCompatActivity {
 
         float temp = info.tempC();
         tvTemp.setText(Float.isNaN(temp) ? getString(R.string.value_na)
-                : String.format(Locale.US, "%.1f°C", temp));
+                : ltr(String.format(Locale.US, "%.1f°C", temp)));
         tvHealth.setText(info.healthText());
         tvVoltage.setText(info.voltageMv > 0
-                ? String.format(Locale.US, "%.2f V", info.voltageMv / 1000f)
+                ? ltr(String.format(Locale.US, "%.2f V", info.voltageMv / 1000f))
                 : getString(R.string.value_na));
         if (info.currentNowUa == Long.MIN_VALUE || info.currentNowUa == 0) {
             tvCurrent.setText(getString(R.string.value_na));
         } else {
-            tvCurrent.setText(String.format(Locale.US, "%d mA", Math.abs(info.currentNowUa) / 1000));
+            tvCurrent.setText(ltr(String.format(Locale.US, "%d mA", Math.abs(info.currentNowUa) / 1000)));
         }
         tvAdvice.setText(buildAdvice(info));
 
@@ -285,6 +285,11 @@ public class MainActivity extends AppCompatActivity {
         } else {
             tvIdle.setText(getString(R.string.value_na));
         }
+    }
+
+    /** Forces left-to-right order for numeric values with Latin units inside an Arabic screen. */
+    private String ltr(String value) {
+        return "\u200E" + value + "\u200E";
     }
 
     private String buildAdvice(BatteryInfo info) {
